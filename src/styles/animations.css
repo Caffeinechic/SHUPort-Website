@@ -1,0 +1,11 @@
+/* Animations and custom styles for the portfolio website */
+
+.blur-blob {
+  filter: blur(120px);
+  opacity: 0.4;
+}
+
+.glass {
+  backdrop-filter: blur(16px);
+  background: rgba(255,255,255,0.08);
+}
